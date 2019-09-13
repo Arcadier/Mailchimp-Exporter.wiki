@@ -16,6 +16,5 @@ This function performs the whole operation of managing the response which will b
     `extractJSONData($batch_id,$dir); ` <br>
     `getData($batch_id,$dir);` <br>
     `setUserToData($batch_id, $dir, $userType); //added function to modify the json data` <br>
-    `error_log('successfully processed the ' .$userType . ' data');`<br>
 `}`<br>
 
