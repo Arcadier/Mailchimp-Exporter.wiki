@@ -11,3 +11,4 @@ Below are the lists of custom fields related to this plugin. <br>
 **Default First Name** - Default first name of users <br>
 **Sync Last Run** - Last Run number of the last exported batch <br>
 **Single Sync ID** -  Batch ID for free accounts <br>
+**Mailchimp Status** -  Indicator if the plugin is toggled ON / OFF
