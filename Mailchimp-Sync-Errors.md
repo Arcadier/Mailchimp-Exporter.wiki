@@ -31,8 +31,8 @@ This error occurs commonly if there are certain fields that are missing in the u
 **Sample Export Error** <br>
 `Data did not match any of the schemas described in anyOf.`
 
-## Forgotten Email Not Subscribed
-If the subscriber has been permanently deleted to Mailchimp. This email should be manually added to Mailchimp's Audience.<br>
+## Forgotten / Deleted Email Not Subscribed
+If the subscriber has been permanently deleted to Mailchimp. This email should be manually added to Mailchimp's Audience.If no intent to re-subscribe again, please **Archive the subscriber instead.** <br>
 **Sample Export Error** <br>
  `"status_code": 400,`  <br>
         `"operation_id": null,` <br> 
