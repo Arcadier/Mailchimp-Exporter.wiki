@@ -7,6 +7,7 @@
 Please remember that **when API keys are changed**, your exported data on the _Export Logs_ **will change also**. All the exported batches from the previous API key **will no longer be displayed**.
 
 ## On Managing Subscribers from Mailchimp 
-Please **DO NOT DELETE** subscribers directly from Mailchimp if not intent to re-subscribe them. This may cause exporting issues through API (may not be able to be exported via plugin). **Use Unsubscribe option instead.**
+Please **DO NOT DELETE** subscribers directly from Mailchimp if not intent to re-subscribe them. This may cause exporting issues through API (may not be able to be exported via plugin). **Use Unsubscribe option instead.** 
+<img src="https://i.ibb.co/D7fwyrF/Screenshot-112.png" alt="Screenshot-112" border="0">
 
 
